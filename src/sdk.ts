@@ -6,7 +6,7 @@
  * fails at runtime, even though it typechecks. The reliable pattern is a
  * default import + destructure, which works in both Node ESM and Vite. This
  * module centralizes that interop so the rest of the codebase imports clean
- * named symbols from "@casper-baret/casper-core".
+ * named symbols from "x402-casper".
  */
 
 import Casper from "casper-js-sdk";

@@ -1,9 +1,9 @@
 /**
  * Casper keypair management on top of casper-js-sdk.
  *
- * Baret wallets are ed25519 by default (secp256k1 supported). A keypair gives
- * us: the algo-prefixed public-key hex, the bare account-hash, the x402 wire
- * address ("00"+accountHash), and EIP-712-compatible signing.
+ * Casper accounts are ed25519 or secp256k1. A keypair gives us: the
+ * algo-prefixed public-key hex, the bare account-hash, the x402 wire address
+ * ("00"+accountHash), and EIP-712-compatible signing.
  */
 
 import { PrivateKey, KeyAlgorithm } from "./sdk.js";

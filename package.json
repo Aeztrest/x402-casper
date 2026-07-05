@@ -1,8 +1,7 @@
 {
-  "name": "@casper-baret/casper-core",
+  "name": "x402-casper",
   "version": "0.1.0",
-  "private": true,
-  "description": "Casper chain primitives for Baret — keypairs, RPC, units, addresses, and x402 EIP-712 payment authorization.",
+  "description": "x402 HTTP micropayment protocol for Casper Network — EIP-712 TransferWithAuthorization signing, verification, and on-chain settlement.",
   "type": "module",
   "main": "./dist/index.js",
   "module": "./dist/index.js",
@@ -14,6 +13,7 @@
     }
   },
   "files": ["dist"],
+  "license": "MIT",
   "scripts": {
     "build": "tsc -p tsconfig.json",
     "dev": "tsc -p tsconfig.json --watch",
@@ -26,6 +26,7 @@
     "casper-js-sdk": "^5.0.12"
   },
   "devDependencies": {
+    "@types/node": "^22.10.2",
     "typescript": "^5.7.2",
     "vitest": "^2.1.8"
   }
